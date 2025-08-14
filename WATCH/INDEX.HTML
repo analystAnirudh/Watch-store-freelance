@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOPPING FACTORY - Premium Watches</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-gray-800">
+
+    <header class="bg-white sticky top-0 z-40 shadow-sm">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0">
+                    <a href="#" id="home-logo" class="text-2xl font-bold text-gray-900">SHOPPING FACTORY</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="#" class="text-gray-600 hover:text-gray-900"><i class="fas fa-search text-xl"></i></a>
+                    <a href="#" class="text-gray-600 hover:text-gray-900"><i class="fas fa-user text-xl"></i></a>
+                    <a href="#" id="cart-icon" class="relative text-gray-600 hover:text-gray-900">
+                        <i class="fas fa-shopping-cart text-xl"></i>
+                        <span id="cart-count" class="absolute -top-2 -right-2 flex items-center justify-center w-5 h-5 text-xs font-bold text-black bg-yellow-400 rounded-full">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="bg-gray-900 text-white py-2 overflow-hidden">
+        <div class="marquee-content flex whitespace-nowrap">
+            <div class="flex items-center space-x-8 px-8">
+                <span class="flex items-center"><svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10l2 2h8a1 1 0 001-1zM3 11h10M16 16l4-4m0 0l-4-4m4 4H9"></path></svg> FREE & FAST SHIPPING</span>
+                <span class="flex items-center"><svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg> 1 YEAR WARRANTY</span>
+                <span class="flex items-center"><svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2h8a2 2 0 002-2v-1a2 2 0 012-2h1.945M7.737 11l-.546 9.487a2 2 0 001.948 2.118H15.86a2 2 0 001.947-2.118L16.263 11M12 16v-4M12 3c2.485 0 4.5 2.015 4.5 4.5 0 2.485-2.015 4.5-4.5 4.5S7.5 9.985 7.5 7.5 9.515 3 12 3z"></path></svg> ALL INDIA SHIPPING</span>
+            </div>
+            <div class="flex items-center space-x-8 px-8">
+                <span class="flex items-center"><svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10l2 2h8a1 1 0 001-1zM3 11h10M16 16l4-4m0 0l-4-4m4 4H9"></path></svg> FREE & FAST SHIPPING</span>
+                <span class="flex items-center"><svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg> 1 YEAR WARRANTY</span>
+                <span class="flex items-center"><svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2h8a2 2 0 002-2v-1a2 2 0 012-2h1.945M7.737 11l-.546 9.487a2 2 0 001.948 2.118H15.86a2 2 0 001.947-2.118L16.263 11M12 16v-4M12 3c2.485 0 4.5 2.015 4.5 4.5 0 2.485-2.015 4.5-4.5 4.5S7.5 9.985 7.5 7.5 9.515 3 12 3z"></path></svg> ALL INDIA SHIPPING</span>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <div id="main-content">
+            
+            <section class="main-section py-8 bg-white">
+                <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex lg:justify-center overflow-x-auto space-x-4 lg:space-x-8 no-scrollbar">
+                        <a href="#" class="flex-shrink-0 text-center group w-24 lg:w-32">
+                            <div class="mx-auto bg-gray-100 rounded-full overflow-hidden flex items-center justify-center w-20 h-20 lg:w-28 lg:h-28 transition-transform duration-300 group-hover:scale-105">
+                                <img src="img/Gemini_Generated_Image_rbnn47rbnn47rbnn.png" class="object-cover w-full h-full">
+                            </div>
+                            <p class="mt-2 text-sm font-semibold text-gray-800">MENS</p>
+                        </a>
+                        <a href="#" class="flex-shrink-0 text-center group w-24 lg:w-32">
+                            <div class="mx-auto bg-gray-100 rounded-full overflow-hidden flex items-center justify-center w-20 h-20 lg:w-28 lg:h-28 transition-transform duration-300 group-hover:scale-105">
+                                <img src="img/FEMALE3.png" class="object-cover w-full h-full">
+                            </div>
+                            <p class="mt-2 text-sm font-semibold text-gray-800">WOMEN</p>
+                        </a>
+                        <a href="#" class="flex-shrink-0 text-center group w-24 lg:w-32">
+                            <div class="mx-auto bg-gray-100 rounded-full overflow-hidden flex items-center justify-center w-20 h-20 lg:w-28 lg:h-28 transition-transform duration-300 group-hover:scale-105">
+                                <img src="img/QUARTZ.png" class="object-cover w-full h-full">
+                            </div>
+                            <p class="mt-2 text-sm font-semibold text-gray-800">QUARTZ</p>
+                        </a>
+                        <a href="#" class="flex-shrink-0 text-center group w-24 lg:w-32">
+                            <div class="mx-auto bg-gray-100 rounded-full overflow-hidden flex items-center justify-center w-20 h-20 lg:w-28 lg:h-28 transition-transform duration-300 group-hover:scale-105">
+                                <img src="img/AUTOMATIC.png" class="object-cover w-full h-full">
+                            </div>
+                            <p class="mt-2 text-sm font-semibold text-gray-800">AUTOMATIC</p>
+                        </a>
+                        <a href="#" class="flex-shrink-0 text-center group w-24 lg:w-32">
+                            <div class="mx-auto bg-gray-100 rounded-full overflow-hidden flex items-center justify-center w-20 h-20 lg:w-28 lg:h-28 transition-transform duration-300 group-hover:scale-105">
+                                <img src="img/LEATHER.png" class="object-cover w-full h-full">
+                            </div>
+                            <p class="mt-2 text-sm font-semibold text-gray-800">LEATHER</p>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="main-section py-8 bg-gray-50">
+                <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                    <h2 class="text-3xl font-bold text-center text-gray-900 mb-8">Our Best Sellers</h2>
+                    <div id="product-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                        </div>
+                </div>
+            </section>
+            
+            <section class="main-section py-8 bg-white">
+                <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                    <h2 class="text-3xl font-bold text-center text-gray-900 mb-8">New Arrivals & Trending</h2>
+                    <div id="new-arrivals-grid" class="flex overflow-x-auto space-x-4 no-scrollbar">
+                        </div>
+                </div>
+            </section>
+
+        </div>
+
+        <div id="product-detail-view" class="hidden">
+            </div>
+
+        <div id="checkout-view" class="hidden">
+            </div>
+
+    </main>
+
+    <footer class="bg-gray-900 text-gray-300">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="col-span-1"><h4 class="text-lg font-semibold text-white mb-4">SHOPPING FACTORY</h4><p class="text-sm">Your trusted destination for premium and stylish watches from world-renowned brands.</p><div class="flex space-x-4 mt-6"><a href="#" class="hover:text-white"><i class="fab fa-facebook-f"></i></a><a href="#" class="hover:text-white"><i class="fab fa-instagram"></i></a><a href="#" class="hover:text-white"><i class="fab fa-twitter"></i></a></div></div>
+                <div><h4 class="text-lg font-semibold text-white mb-4">Shop</h4><ul class="space-y-2 text-sm"><li><a href="#" class="hover:text-white">Mens Watches</a></li><li><a href="#" class="hover:text-white">Womens Watches</a></li><li><a href="#" class="hover:text-white">New Arrivals</a></li><li><a href="#" class="hover:text-white">Best Sellers</a></li></ul></div>
+                <div><h4 class="text-lg font-semibold text-white mb-4">Help</h4><ul class="space-y-2 text-sm"><li><a href="#" class="hover:text-white">Contact Us</a></li><li><a href="#" class="hover:text-white">FAQ</a></li><li><a href="#" class="hover:text-white">Shipping Policy</a></li><li><a href="#" class="hover:text-white">Return Policy</a></li></ul></div>
+                <div><h4 class="text-lg font-semibold text-white mb-4">Company</h4><ul class="space-y-2 text-sm"><li><a href="#" class="hover:text-white">About Us</a></li><li><a href="#" class="hover:text-white">Careers</a></li><li><a href="#" class="hover:text-white">Terms of Service</a></li><li><a href="#" class="hover:text-white">Privacy Policy</a></li></ul></div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-800 text-center text-sm">&copy; 2025 SHOPPING FACTORY. All Rights Reserved.</div>
+        </div>
+    </footer>
+    
+    <a href="https://wa.me/918114070503" target="_blank" class="fixed bottom-5 right-5 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center text-white shadow-lg hover:bg-green-600 transition-transform hover:scale-110 z-30"><i class="fab fa-whatsapp text-4xl"></i></a>
+    
+    <div id="cart-drawer" class="cart-drawer fixed top-0 right-0 h-full w-full max-w-md bg-white shadow-2xl z-50 transform translate-x-full">
+        <div class="flex flex-col h-full">
+            <div class="flex items-center justify-between p-6 border-b"><h3 class="text-xl font-bold">Your Cart</h3><button id="close-cart-btn" class="text-gray-500 hover:text-gray-900 text-2xl">&times;</button></div>
+            <div id="cart-body" class="flex-grow p-6 overflow-y-auto"></div>
+            <div id="cart-footer" class="p-6 border-t bg-gray-50 hidden">
+                <div id="upsell-section" class="mb-4"></div>
+                <div class="flex justify-between items-center font-bold text-lg mb-4"><span>Subtotal</span><span id="subtotal-price">₹0</span></div>
+                <button id="checkout-btn" class="block w-full text-center bg-gray-900 text-white font-semibold py-3 px-6 rounded-lg hover:bg-gray-700 transition-colors">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="confirmation-modal" class="modal-container fixed inset-0 bg-black bg-opacity-60 z-50 flex items-center justify-center p-4 hidden">
+        <div class="modal-box bg-white p-8 rounded-lg shadow-2xl w-full max-w-md text-center transform scale-95">
+            <h2 class="text-2xl font-bold mb-4">Confirm Your Order</h2>
+            <p class="text-gray-600 mb-6">To finalize your order, please share the payment screenshot with us on WhatsApp. Our team will verify it and confirm your order.</p>
+            <a id="whatsapp-share-btn" href="#" target="_blank" class="w-full mb-3 inline-block bg-green-500 text-white font-bold py-3 px-6 rounded-lg hover:bg-green-600 transition-colors">
+                <i class="fab fa-whatsapp mr-2"></i>Share on WhatsApp
+            </a>
+            <button id="continue-shopping-btn" class="w-full text-gray-600 font-semibold py-2 px-6 rounded-lg hover:bg-gray-100 transition-colors">Continue Shopping</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

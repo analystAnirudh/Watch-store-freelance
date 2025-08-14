@@ -1,0 +1,51 @@
+/* Custom Styles to augment Tailwind */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #F8F9FA;
+}
+
+/* Hero Slider Transitions */
+.slide {
+    transition: opacity 1s ease-in-out;
+}
+
+/* Cart Drawer Transitions */
+.cart-drawer {
+    transition: transform 0.4s ease-in-out;
+}
+
+/* Accordion transition */
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+
+/* Marquee Animation */
+.marquee-content {
+    animation: marquee 20s linear infinite;
+}
+@keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+}
+
+/* Modal Transitions */
+.modal-container {
+    transition: opacity 0.3s ease-in-out;
+}
+.modal-box {
+    transition: transform 0.3s ease-in-out;
+}
+.product-card iframe {
+    pointer-events: none;
+}
+
+/* Horizontal Scrollbar Hide */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
